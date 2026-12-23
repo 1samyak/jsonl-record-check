@@ -3,9 +3,7 @@
 Run a validation pass on newline-delimited JSON before importing it into an index or data store. Every nonblank input line must be a JSON object; required keys can be supplied on the command line.
 
 ```sh
-printf '{"id":1,"name":"a"}
-{"id":2}
-' > records.jsonl
+printf '{"id":1,"name":"a"}\n{"id":2}\n' > records.jsonl
 python jsonl_check.py records.jsonl --required id --required name
 ```
 
